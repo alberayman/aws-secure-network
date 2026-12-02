@@ -30,7 +30,7 @@ port 22 on the PrivateLink endpoint (blocked, but counted). Not an incident: rul
 | 12–17 | **Detect:** alarm emails (3) + GuardDuty email (sev 8, victim instance ID) | inbox, GuardDuty console | – |
 | 17–21 | **Investigate:** Athena saved query **15** (replace X with `output -raw victim_private_ip`) | Athena | – |
 | 21–23 | **Preserve:** evidence snapshot with tags `Case=IR-001`, `Phase=pre-containment` | CLI (runbook) | – |
-| 23–26 | **Contain:** `sed -i '' 's/^isolate_victim *= *false/isolate_victim   = true/' terraform/envs/dev/terraform.tfvars` → `make plan` → **read the plan line aloud** ("0 to add, 2 to change, 0 to destroy: only the victim's SG and the NACL; approved") → `make apply` → `make demo ARGS="--only T39"` | terminal 1 | – |
+| 23–26 | **Contain:** `sed -i '' 's/^isolate_victim *= *false/isolate_victim   = true/' terraform/envs/dev/terraform.tfvars` → `make plan` → **read the plan line aloud** ("0 to add, 2 to change, 0 to destroy: only the victim's SG and the NACL; approved") → `make apply` → `make demo ARGS="--only T39 --auto"` | terminal 1 | – |
 | 26–28 | **Audit + lessons:** CloudTrail events; lessons table; production next steps | CloudTrail, runbook | – |
 
 During the full run, **T39 shows SKIP** (the victim is not isolated yet); it is run on its own after containment.

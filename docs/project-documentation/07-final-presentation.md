@@ -43,7 +43,7 @@ make sleep           # always at the end of the session
 | Item | Detail |
 |---|---|
 | Final report | [final-report.md](../final-report.md): executive summary, architecture, the four stages, design-only components, decisions and trade-offs, cost, lessons learned, production next steps |
-| Slide deck | 20 slides: team, problem, what we built, architecture, defence layers, the four stages, traffic flows, live demo, IR-001 detection and containment, proof, how we worked, lessons, production next steps, project roadmap. Export: `docs/presentation/final-presentation.pdf` *(to be added)* |
+| Slide deck | 20 slides: team, problem, what we built, architecture, defence layers, the four stages, traffic flows, live demo, IR-001 detection and containment, proof, how we worked, lessons, production next steps, project roadmap. PDF: [final-presentation.pdf](../presentation/final-presentation.pdf) |
 | One-page summary | [project-roadmap.png](../architecture/project-roadmap.png) |
 | Live demo | Full project test in about 28 minutes: IR-001 attack in the background, 35 automated tests, detection emails, Athena investigation, evidence snapshot, containment with the site up, CloudTrail audit ([demo-script.md](../demo-script.md)) |
 | Challenges → solutions | Bug reports B1–B16 in [06-testing-qa.md §6.3](06-testing-qa.md) and lessons learned in [final-report.md §10](../final-report.md) |
