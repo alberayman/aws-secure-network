@@ -1,4 +1,5 @@
 # Change log (system of record for applies and destroys)
+| 2026-12-02 13:40 | Alber (secnet-lab) | 2 | Wake stack for pre-demo full test (plan tf.plan) | 163 add / 5 change / 0 destroy; changes = reverse of 22 Nov sleep | Alber | pending | make demo --auto, then make sleep |
 
 Every `terraform apply`, `terraform destroy`, `make sleep` or hand-made change in the shared
 AWS account gets one entry here, newest first (see `CHANGE_POLICY.md` in the project folder).

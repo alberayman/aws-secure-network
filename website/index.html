@@ -82,13 +82,22 @@
 
 <nav>
   <div class="wrap">
-    <a href="#why">Why</a><a href="#this-page">This page</a><a href="#architecture">Architecture</a>
+    <a href="#glance">At a glance</a><a href="#why">Why</a><a href="#this-page">This page</a><a href="#architecture">Architecture</a>
     <a href="#features">What it does</a><a href="#layers">Security layers</a><a href="#proof">Proof</a>
     <a href="#how">How we work</a><a href="#next">Production next steps</a>
   </div>
 </nav>
 
 <main class="wrap">
+
+  <section id="glance">
+    <h2>The project at a glance</h2>
+    <p class="sub">The whole project on one page: the problem, the solution, the architecture, how we detect and respond, and what we proved.</p>
+    <figure>
+      <a href="project-roadmap.png"><img src="project-roadmap.png" alt="Project roadmap: three needs (keep attackers out, connect safely, detect and respond fast); defence in depth across three tiers in two Availability Zones; one path in from users through CloudFront and WAF, load balancer and web server to an isolated RDS MySQL database, with a hub VPC connected to two spokes, an office over IPsec VPN and a PrivateLink service; detection with GuardDuty, Security Hub, Config, DNS Firewall, flow logs, CloudTrail and an IR runbook; 35 of 35 automated tests passing; a four-week timeline, the technology stack, the deployment gate, project outcomes and production next steps." loading="lazy"></a>
+      <figcaption>Project roadmap (select to open full size).</figcaption>
+    </figure>
+  </section>
 
   <section id="why">
     <h2>Why this project</h2>

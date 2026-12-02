@@ -25,3 +25,13 @@
 | 2026-11-22 14:14:20 | Step 2 – 10 SSH attempts to 10.1.1.34:22 | ir-simulate.sh | simulation script |
 | 2026-11-22 14:14:24 | Step 3 – DNS lookups of guarddutyc2activityb.com (C2 test domain) | ir-simulate.sh | simulation script |
 | 2026-11-22 14:14:29 | Step 4 – lookup of c2.evil-demo.example (blocklisted) | ir-simulate.sh | simulation script |
+
+**Run 2026-12-02 14:15:12 UTC · rehearsal**
+
+| Time (UTC) | Event | Source | By |
+|---|---|---|---|
+| 2026-12-02 14:15:12 | T0 – simulation starts on i-09b4ffff9c5d54bff (10.0.11.115) | ir-simulate.sh | simulation script |
+| 2026-12-02 14:15:18 | Step 1 – port scan of Spoke A 10.1.1.63 (~80 ports) | ir-simulate.sh | simulation script |
+| 2026-12-02 14:15:41 | Step 2 – 10 SSH attempts to 10.1.1.63:22 | ir-simulate.sh | simulation script |
+| 2026-12-02 14:15:45 | Step 3 – DNS lookups of guarddutyc2activityb.com (C2 test domain) | ir-simulate.sh | simulation script |
+| 2026-12-02 14:15:50 | Step 4 – lookup of c2.evil-demo.example (blocklisted) | ir-simulate.sh | simulation script |

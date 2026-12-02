@@ -5,9 +5,10 @@
 locals {
   site_dir = "${path.module}/../../../website"
   site_files = {
-    "index.html"        = "text/html; charset=utf-8"
-    "architecture.png"  = "image/png"
-    "traffic-flows.png" = "image/png"
+    "index.html"          = "text/html; charset=utf-8"
+    "architecture.png"    = "image/png"
+    "traffic-flows.png"   = "image/png"
+    "project-roadmap.png" = "image/png"
   }
 }
 
